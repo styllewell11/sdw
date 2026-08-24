@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wemilly - Mural Especial</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <div class="photo-backdrop" aria-hidden="true">
+      <div class="rose-floating" style="--rose-size:86px; --rose-left:12%; --rose-delay:1s; --rose-duration:22s;"></div>
+      <div class="rose-floating" style="--rose-size:72px; --rose-left:28%; --rose-delay:2.4s; --rose-duration:20s;"></div>
+      <div class="rose-floating" style="--rose-size:96px; --rose-left:54%; --rose-delay:0.4s; --rose-duration:26s;"></div>
+      <div class="rose-floating" style="--rose-size:68px; --rose-left:80%; --rose-delay:3.2s; --rose-duration:24s;"></div>
+      <div class="rose-floating" style="--rose-size:78px; --rose-left:44%; --rose-delay:1.8s; --rose-duration:28s;"></div>
+    </div>
+    <div class="flower-ring"></div>
+    <div class="flower-ring second"></div>
+    <main class="content">
+      <section class="login-panel" id="loginPanel">
+        <div class="welcome-card">
+          <span class="card-flag">Mural especial</span>
+          <h1>Bem-vinda, Wemilly</h1>
+          <p>Vamos abrir o mural com um toque de carinho? Conte seu nome e a frase secreta com amor.</p>
+        </div>
+
+        <form id="loginForm">
+          <div class="question-card">
+            <span class="question-pill">Como você se apresenta?</span>
+            <input type="text" id="nameInput" placeholder="Wemilly Gomes Batista da Silva" autocomplete="name" />
+          </div>
+
+          <div class="question-card">
+            <span class="question-pill">Qual frase faz seu coração sorrir?</span>
+            <input type="password" id="secretInput" placeholder="Sua resposta secreta" autocomplete="off" />
+          </div>
+
+          <div class="action-row">
+            <button type="submit">Abrir meu mural</button>
+            <span class="tiny-note">💌 Segredo só seu</span>
+          </div>
+
+          <p class="error" id="errorMessage"></p>
+        </form>
+
+        <div class="sparkle-cluster" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </section>
+
+      <section class="gallery-page hidden" id="galleryPage">
+        <header class="hero-card">
+          <div>
+            <span>Só para você</span>
+            <h1>Feliz dia dos Namorados</h1>
+            <p>feito com muito amor por mim para você, minha princesa linda, maravilhosa e perfeita.
+            </p>
+          </div>
+          <button class="logout-button" id="logoutButton">Sair</button>
+        </header>
+
+        <section class="text-editor">
+          <div class="editor-card">
+            <h2>Leia com atenção</h2>
+            <div class="memo-display" id="memoText">Amor, queria te lembrar o quanto você é especial para mim. Desde que você entrou na minha vida, meus dias ficaram mais felizes, leves e cheios de significado. Seu sorriso tem o poder de melhorar qualquer momento, e seu carinho me faz sentir a pessoa mais sortuda do mundo.
+
+Obrigado por estar ao meu lado, por me apoiar, me compreender e compartilhar tantos momentos incríveis comigo. Cada lembrança que construímos juntos é um tesouro que guardo com muito amor.
+
+Você sabe que eu sempre digo uma coisa, e digo de coração: dinheiro eu faço de novo, mas seu sorriso não tem preço. Ver você feliz vale muito mais do que qualquer coisa material, porque a sua felicidade é uma das coisas mais importantes para mim.
+
+Eu amo cada detalhe seu e sou muito grato por ter você na minha vida. Que a gente continue crescendo juntos, realizando nossos sonhos e criando histórias que vamos lembrar para sempre. Você é meu porto seguro, minha melhor companhia e uma das maiores razões da minha felicidade.</div>
+          </div>
+        </section>
+
+        <section class="photo-wall">
+          <h2>O mural com nossas fotos</h2>
+          <div class="photos-grid">
+            <article class="photo-card">
+              <img src="foto 1.jpeg" alt="Foto 1" data-caption="dia onde te pedi em namoro 13/05" />
+              <button class="photo-btn" aria-label="Mostrar lembrança">❤</button>
+            </article>
+            <article class="photo-card">
+              <img src="foto 2.jpeg" alt="Foto 2" data-caption="você passou horas comigo na concessionária" />
+              <button class="photo-btn" aria-label="Mostrar lembrança">❤</button>
+            </article>
+            <article class="photo-card">
+              <img src="foto 3.jpeg" alt="Foto 3" data-caption="melhor queima que já tirei seu, e memso assim continuou linda!" />
+              <button class="photo-btn" aria-label="Mostrar lembrança">❤</button>
+            </article>
+            <article class="photo-card">
+              <img src="foto 4.jpeg" alt="Foto 4" data-caption="Dia onde fui pra sua casa pela primeira vez" />
+              <button class="photo-btn" aria-label="Mostrar lembrança">❤</button>
+            </article>
+            <article class="photo-card">
+              <img src="foto 5.jpeg" alt="Foto 5" data-caption="Nossa primeira foto juntos" />
+              <button class="photo-btn" aria-label="Mostrar lembrança">❤</button>
+            </article>
+            <article class="photo-card">
+              <img src="foto 6.jpeg" alt="Foto 6" data-caption="simplismente você!" />
+              <button class="photo-btn" aria-label="Mostrar lembrança">❤</button>
+            </article>
+          </div>
+        </section>
+        <div class="emergency-footer">
+          <a href="tel:+5581983870461" class="emergency-button" aria-label="Ligar para emergência">
+            <strong>Emergência</strong>
+            <span class="emergency-label">Caso precise de mim, é só me ligar</span>
+            <span>81 98387-0461</span>
+          </a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <audio id="backgroundMusic" loop preload="auto">
+    <source src="audio da música!.mpeg" type="audio/mpeg" />
+    Seu navegador não suporta áudio.
+  </audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
